@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNIVERSAL MOTION CONTROLLER | Brendan Roberts</title>
+  <meta name="description" content="A project overview of PROJECT NAME by Brendan Roberts.">
+
+  <!-- This assumes the file is saved inside the Projects folder. -->
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="icon" type="image/png" href="../favicon.png">
+
+  <!-- Page-specific layout styles. The main portfolio stylesheet is still loaded above. -->
+  <style>
+    .project-page { width: min(100% - 2rem, 1100px); margin: 0 auto; padding: 2rem 0 5rem; }
+    .project-breadcrumb { margin: 0 0 1.5rem; font-size: .9rem; }
+    .project-breadcrumb a, .project-links a { color: var(--accent, #65a9ff); }
+    .project-hero { padding: clamp(2rem, 6vw, 4.5rem) 0 2.5rem; border-bottom: 1px solid var(--border, rgba(255,255,255,.15)); }
+    .project-kicker { color: var(--accent, #65a9ff); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .project-hero h1 { margin: .6rem 0 1rem; font-size: clamp(2.3rem, 6vw, 4.2rem); line-height: 1.05; }
+    .project-summary { max-width: 760px; font-size: 1.15rem; line-height: 1.7; opacity: .85; }
+    .project-meta, .project-links { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; margin-top: 1.5rem; }
+    .project-meta { font-size: .9rem; opacity: .8; }
+    .project-section { padding: 2.5rem 0; border-bottom: 1px solid var(--border, rgba(255,255,255,.12)); }
+    .project-section h2 { margin-top: 0; margin-bottom: 1rem; }
+    .project-section p, .project-section li { line-height: 1.75; }
+    .project-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin-top: 1.25rem; }
+    .project-gallery figure { margin: 0; }
+    .project-gallery img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; border: 1px solid var(--border, rgba(255,255,255,.15)); }
+    .project-gallery figcaption { margin-top: .5rem; font-size: .85rem; opacity: .75; }
+    .project-back { display: inline-block; margin-top: 2rem; }
+    header nav {
+      display: flex;
+      align-items: center;
+      gap: 45px;
+    }
+
+    header nav div {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVIGATION: You can replace this with the exact header from index.html. -->
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <div>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <p class="project-breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="../index.html#projects">Projects</a> /
+      UNIVERSAL MOTION CONTROLLER
+    </p>
+
+    <!-- INTRODUCTION: Replace the sample text and project details. -->
+    <section class="project-hero">
+      <span class="project-kicker">PROJECT CATEGORY · PROJECT STATUS</span>
+      <h1>UNIVERSAL MOTION CONTROLLER</h1>
+      <p class="project-summary">
+        The Universal Motion Controller (UMC) is a circuit board designed to make projects easier to develop. The UMC contains hardware for Stepper Motors, Servo Motors, DC Motors, and Limit Switches. The UMC will be used in the development of my CNC Pen Plotter project.
+      </p>
+
+      <div class="project-meta">
+        <span><strong>Status:</strong> In development</span>
+        <span><strong>Started:</strong> November 2026</span>
+        <span><strong>Type:</strong> Personal</span>
+      </div>
+
+      <div class="project-links">
+        <!-- Replace this URL with the project's GitHub repository. -->
+        <a href="https://github.com/RobeBren/Universal-Motion-Controller" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        <!-- Optional: uncomment and update if you have a report.
+        <a href="../Documents/PROJECT-REPORT.pdf" target="_blank" rel="noopener noreferrer">View Report ↗</a>
+        -->
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Overview</h2>
+      <p>
+        Describe the project in more detail. What does the system do? What is its
+        intended application? What made you decide to build it?
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Goals &amp; Requirements</h2>
+      <ul>
+        <li>Describe a primary project goal or requirement.</li>
+        <li>Describe another important functional or technical requirement.</li>
+        <li>Include relevant constraints such as size, cost, power, accuracy, or safety.</li>
+      </ul>
+    </section>
+
+    <section class="project-section">
+      <h2>Design &amp; Implementation</h2>
+      <h3>Hardware</h3>
+      <p>
+        Describe the hardware architecture, components, circuit design, PCB,
+        mechanical design, sensors, motors, or interfaces. Keep only what applies.
+      </p>
+
+      <h3>Software &amp; Controls</h3>
+      <p>
+        Describe the firmware, software, control logic, algorithms, communication,
+        or user interface. Mention languages and tools where useful.
+      </p>
+
+      <h3>Engineering Decisions</h3>
+      <p>
+        Explain meaningful design decisions. What alternatives did you consider,
+        and why did you choose this approach?
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Design Gallery</h2>
+      <p>Add photos, CAD screenshots, schematics, PCB layouts, test setups, or results.</p>
+
+      <div class="project-gallery">
+        <figure>
+          <!-- Put your image in the Images folder and update this path. -->
+          <img src="../Images/REPLACE-WITH-IMAGE-1.jpg" alt="Describe what this image shows">
+          <figcaption>Figure 1 — Add a short description.</figcaption>
+        </figure>
+        <figure>
+          <img src="../Images/REPLACE-WITH-IMAGE-2.jpg" alt="Describe what this image shows">
+          <figcaption>Figure 2 — Add a short description.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Testing &amp; Results</h2>
+      <p>
+        Explain what you have tested, how you tested it, and what happened.
+        Include measurements or results when available. Be clear about what is
+        working and what has not yet been verified.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Current Status &amp; Next Steps</h2>
+      <p><strong>Current status:</strong> Summarize what is complete and currently working.</p>
+      <ul>
+        <li>Completed: describe a completed feature or milestone.</li>
+        <li>In progress: describe what you are currently working on.</li>
+        <li>Next: describe the next planned improvement or test.</li>
+      </ul>
+    </section>
+
+    <!-- Especially useful for team or senior-design projects. Remove if not needed. -->
+    <section class="project-section">
+      <h2>My Contributions</h2>
+      <p>
+        For a team project, explain which parts you personally designed,
+        implemented, tested, or documented. Remove this section for an individual
+        project if it does not add anything.
+      </p>
+    </section>
+
+    <a class="project-back" href="../index.html#projects">← Back to all projects</a>
+  </main>
+
+  <!-- Optional: copy the footer from index.html here to keep pages consistent. -->
+</body>
+</html>
