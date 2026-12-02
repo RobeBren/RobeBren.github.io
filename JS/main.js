@@ -4,3 +4,4 @@ theme.addEventListener('click',()=>{document.body.classList.toggle('light');loca
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰';});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
 document.querySelector('#year').textContent=new Date().getFullYear();
+// Replace each project card href="#" with the matching public GitHub repository URL.
