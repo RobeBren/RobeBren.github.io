@@ -108,9 +108,12 @@
     <section class="project-section">
       <h2>Goals &amp; Requirements</h2>
       <ul>
-        <li>Describe a primary project goal or requirement.</li>
-        <li>Describe another important functional or technical requirement.</li>
-        <li>Include relevant constraints such as size, cost, power, accuracy, or safety.</li>
+        <li>Develop a reusable, modular PCB capable of controlling multiple motion systems and automation projects.</li>
+        <li>Support stepper motors, servo motors, limit switches, emergency stop inputs, and general-purpose I/O.</li>
+        <li>Use an ESP32 microcontroller for configurable control logic and serial communication.</li>
+        <li>Provide regulated 12V, 6V, and 3.3V power rails for connected hardware.</li>
+        <li>Incorporate reverse-polarity protection and appropriate power management.</li>
+        <li>Maintain a compact PCB layout with standardized connectors for simplified integration.</li>
       </ul>
     </section>
 
@@ -118,36 +121,57 @@
       <h2>Design &amp; Implementation</h2>
       <h3>Hardware</h3>
       <p>
-        Describe the hardware architecture, components, circuit design, PCB,
-        mechanical design, sensors, motors, or interfaces. Keep only what applies.
+        The UMC is designed around an ESP32-S3 microcontroller
+        mounted on a custom PCB designed in KiCad. The board
+        integrates stepper motor driver interfaces, servo
+        connections, limit switch inputs, emergency stop
+        functionality, and general-purpose I/O.
+      </p>
+      <p>
+        The power system uses a 12V DC input with dedicated
+        voltage regulation to provide 6V for servo motors
+        and 3.3V for the microcontroller and logic circuits.
+        Additional protection circuitry is incorporated into
+        the power input design.
       </p>
 
       <h3>Software &amp; Controls</h3>
       <p>
-        Describe the firmware, software, control logic, algorithms, communication,
-        or user interface. Mention languages and tools where useful.
+        Firmware is developed in C/C++ using PlatformIO and
+        Visual Studio Code. The ESP32-S3 handles motor control,
+        input monitoring, and communication with external
+        devices. A centralized configuration header is used
+        to organize hardware pin assignments and motion
+        control settings, making the firmware easier to
+        maintain and adapt to different applications.
       </p>
 
       <h3>Engineering Decisions</h3>
       <p>
-        Explain meaningful design decisions. What alternatives did you consider,
-        and why did you choose this approach?
+        The design prioritizes reusability, modularity, and
+        ease of integration. Rather than developing a
+        dedicated controller for each project, the UMC
+        combines common motion control functions into a
+        single hardware platform. Separate regulated power
+        rails accommodate the different voltage requirements
+        of motors and digital electronics, while standardized
+        connectors simplify integration with external
+        hardware.
       </p>
     </section>
 
     <section class="project-section">
       <h2>Design Gallery</h2>
-      <p>Add photos, CAD screenshots, schematics, PCB layouts, test setups, or results.</p>
 
       <div class="project-gallery">
         <figure>
           <!-- Put your image in the Images folder and update this path. -->
-          <img src="../Images/REPLACE-WITH-IMAGE-1.jpg" alt="Describe what this image shows">
-          <figcaption>Figure 1 — Add a short description.</figcaption>
+          <img src="../Images/REPLACE-WITH-IMAGE-1.jpg" alt="PCB Design (KiCad 3D Render)">
+          <figcaption>Figure 1 — PCB Design (KiCad 3D Render).</figcaption>
         </figure>
         <figure>
-          <img src="../Images/REPLACE-WITH-IMAGE-2.jpg" alt="Describe what this image shows">
-          <figcaption>Figure 2 — Add a short description.</figcaption>
+          <img src="../Images/REPLACE-WITH-IMAGE-2.jpg" alt="Physical PCB (Assembled Prototype)">
+          <figcaption>Figure 2 — Physical PCB (Assembled Prototype).</figcaption>
         </figure>
       </div>
     </section>
@@ -155,30 +179,28 @@
     <section class="project-section">
       <h2>Testing &amp; Results</h2>
       <p>
-        Explain what you have tested, how you tested it, and what happened.
-        Include measurements or results when available. Be clear about what is
-        working and what has not yet been verified.
+        The UMC is currently in the PCB design stage and has
+        not yet progressed to hardware manufacturing or
+        physical testing. Electrical design reviews and
+        schematic verification are part of the development
+        process. Functional testing of motor control, power
+        regulation, and I/O interfaces will be performed
+        once the PCB has been manufactured and assembled.
       </p>
     </section>
 
     <section class="project-section">
       <h2>Current Status &amp; Next Steps</h2>
-      <p><strong>Current status:</strong> Summarize what is complete and currently working.</p>
-      <ul>
-        <li>Completed: describe a completed feature or milestone.</li>
-        <li>In progress: describe what you are currently working on.</li>
-        <li>Next: describe the next planned improvement or test.</li>
-      </ul>
-    </section>
-
-    <!-- Especially useful for team or senior-design projects. Remove if not needed. -->
-    <section class="project-section">
-      <h2>My Contributions</h2>
-      <p>
-        For a team project, explain which parts you personally designed,
-        implemented, tested, or documented. Remove this section for an individual
-        project if it does not add anything.
+      <p><strong>Current status:</strong> The UMC is currently
+        in the hardware design and development stage. The
+        overall system architecture and primary hardware
+        requirements have been established.
       </p>
+      <ul>
+        <li>Completed: Established system architecture, identified core components, and defined motor control, I/O, and power requirements.</li>
+        <li>In progress: Developing the circuit schematic and PCB layout in KiCad, including power regulation and protection circuitry.</li>
+        <li>Next: Finalize the PCB design, manufacture prototype boards, assemble the hardware, and begin firmware development and functional testing.</li>
+      </ul>
     </section>
 
     <a class="project-back" href="../index.html#projects">← Back to all projects</a>
