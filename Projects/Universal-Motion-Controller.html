@@ -99,8 +99,7 @@
       <p>
         The project focuses on creating a reusable and modular hardware
         platform that can be adapted for applications such as CNC
-        machines, pen plotters, and other automated systems. The board
-        incorporates integrated power regulation and standardized
+        machines, pen plotters, and other automated systems. The first version will not include an integrated power regulation system. It will use standardized
         connections to simplify hardware integration across projects.
       </p>
     </section>
@@ -111,8 +110,6 @@
         <li>Develop a reusable, modular PCB capable of controlling multiple motion systems and automation projects.</li>
         <li>Support stepper motors, servo motors, limit switches, emergency stop inputs, and general-purpose I/O.</li>
         <li>Use an ESP32 microcontroller for configurable control logic and serial communication.</li>
-        <li>Provide regulated 12V, 6V, and 3.3V power rails for connected hardware.</li>
-        <li>Incorporate reverse-polarity protection and appropriate power management.</li>
         <li>Maintain a compact PCB layout with standardized connectors for simplified integration.</li>
       </ul>
     </section>
@@ -126,13 +123,6 @@
         integrates stepper motor driver interfaces, servo
         connections, limit switch inputs, emergency stop
         functionality, and general-purpose I/O.
-      </p>
-      <p>
-        The power system uses a 12V DC input with dedicated
-        voltage regulation to provide 6V for servo motors
-        and 3.3V for the microcontroller and logic circuits.
-        Additional protection circuitry is incorporated into
-        the power input design.
       </p>
 
       <h3>Software &amp; Controls</h3>
@@ -183,8 +173,7 @@
         not yet progressed to hardware manufacturing or
         physical testing. Electrical design reviews and
         schematic verification are part of the development
-        process. Functional testing of motor control, power
-        regulation, and I/O interfaces will be performed
+        process. Functional testing of motor control and I/O interfaces will be performed
         once the PCB has been manufactured and assembled.
       </p>
     </section>
@@ -198,7 +187,7 @@
       </p>
       <ul>
         <li>Completed: Established system architecture, identified core components, and defined motor control, I/O, and power requirements.</li>
-        <li>In progress: Developing the circuit schematic and PCB layout in KiCad, including power regulation and protection circuitry.</li>
+        <li>In progress: Developing the circuit schematic and PCB layout in KiCad, including protection circuitry.</li>
         <li>Next: Finalize the PCB design, manufacture prototype boards, assemble the hardware, and begin firmware development and functional testing.</li>
       </ul>
     </section>
